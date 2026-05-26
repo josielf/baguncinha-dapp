@@ -1,8 +1,11 @@
 [workspace]
 members = [
-    "contracts/*",
+    "contracts/token",
 ]
 resolver = "2"
+
+[workspace.package]
+edition = "2021"
 
 [workspace.dependencies]
 soroban-sdk = { version = "21.0.0", features = ["testutils"] }
